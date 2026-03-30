@@ -1,3 +1,6 @@
-#include <string>
+#ifndef MEET_HPP
+#define MEET_HPP
 
-std::string meet();
+double findMedianFromFile(const char* filename);
+
+#endif
